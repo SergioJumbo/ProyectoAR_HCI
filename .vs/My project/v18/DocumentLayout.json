@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\assets\\scripts\\chatbotuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\chatbotuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\assets\\scripts\\taptoplaceboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\taptoplaceboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\assets\\scripts\\circuittutoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\circuittutoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\assets\\scripts\\simpleelectronicsbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\simpleelectronicsbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\assets\\scripts\\componentcatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\componentcatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\usuario itc\\desktop\\proyecto_hci\\my project\\assets\\scripts\\grokchatcompletionsbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\grokchatcompletionsbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\assets\\scripts\\objectmanipulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objectmanipulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\SceneLoader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\SceneLoader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GrokChatCompletionsBot.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\GrokChatCompletionsBot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GrokChatCompletionsBot.cs",
+              "ToolTip": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\GrokChatCompletionsBot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GrokChatCompletionsBot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:08:59.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SimpleElectronicsBot.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\SimpleElectronicsBot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SimpleElectronicsBot.cs",
+              "ToolTip": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\SimpleElectronicsBot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SimpleElectronicsBot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:08:22.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatbotUIController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\ChatbotUIController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChatbotUIController.cs",
+              "ToolTip": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\ChatbotUIController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChatbotUIController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAswFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:08:22.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CircuitTutorIA.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\CircuitTutorIA.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CircuitTutorIA.cs",
+              "ToolTip": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\CircuitTutorIA.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CircuitTutorIA.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAkwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:08:22.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SceneLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\SceneLoader.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SceneLoader.cs",
+              "ToolTip": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\SceneLoader.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SceneLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:08:22.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComponentCatalog.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\ComponentCatalog.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ComponentCatalog.cs",
+              "ToolTip": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\ComponentCatalog.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ComponentCatalog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:08:22.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TapToPlaceBoard.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\TapToPlaceBoard.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TapToPlaceBoard.cs",
+              "ToolTip": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\TapToPlaceBoard.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TapToPlaceBoard.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T05:08:22.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ObjectManipulator.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\ObjectManipulator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ObjectManipulator.cs",
+              "ToolTip": "C:\\Users\\Usuario iTC\\Desktop\\Proyecto_HCI\\My project\\Assets\\Scripts\\ObjectManipulator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ObjectManipulator.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAADwv3wAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKmSURBVDhP7dFPSJNxHAbw5/vunQ3xbU4naqaSMxObhTkqA\u002B3PQUrwEISU9AfyX6dyEd0ko1NQblYQKdLB1ENKsDoEUSEWNrc0LaxMDwnmdJbOmZtu7/vtkBvvpZMdfW7fHx94HvgBG1lvCAC\u002BL3w39Hzr0T358gifvZPISMqAtdCK0sQCf3KyeSmCO0Y6DFpBG6owVywxXxPah01GY6zRV5ZTthIxAgAEggGboJA7xBo3iWG3qJA7Rhbdv2RNXQQCQDAUtPlX/XUA0D5sMobl0HPP0lSJ2ogAcGfIliAK4pbdibtcC8GFe4VJFpvT40wY8AxIavxwtCWBAQkAWj/aNQpiksHQqQ0BQE5LliNzc6ZUnFLSKjMcRFTX73lTuxTyd53Lr\u002Br8HfBX2j80wbfiO0VEPwD0MjgOQC0Yz0x609g2aftY94nuThEAvMuz8Aa8vS9Ovu5cK7ptbsuNJYUnREXUg4TCv/WkZ2YQoRBMOhC0IM4GSNIIUKIzDfY4h6FZaow\u002B/CNqZ2yKTY23S1PxzVK52gjq43\u002BEsNYMosH5S/7oSnNbbgMB49aCq\u002BOLq74G29At\u002BFYX94LZR8BXJugAKgZ4xKTPnsnSm1yPj/fcEAEgTUpHupR\u002BsKivqFI2wEHzVNc7\u002Ber04qqvKyyE3zMrgwAA5h1rnzIIcBzA\u002B8GYAPMYyzQRXXjl5WVHWJHLF1cWXE5P/90jGaV2ZiVBVuTr9489iK4\u002B0L7PwcBg/xlnY3H7nlQFWjeYLrw9\u002B\u002B5pxAgAUJVXM58amzLtmnFt9Qbmbo7OfVo5lHZ4\u002BmJBvT8CAaA6r2a\u002BemetHwBq8uvl83k1s1Xm2qDaCAAgh2QrWLCILFtkkIUgWkRNyAINWtRY3sRWXuYWANCN6X4qWj5KPupTm42sP38A\u002BPobLn6iw4AAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-02-11T05:08:22.232Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
